@@ -52,6 +52,12 @@ path = "src/markitdown/__about__.py"
 [project.scripts]
 markitdown = "markitdown.__main__:main"
 
+[tool.hatch.envs.hatch-test]
+extra-dependencies = [
+  "pdfplumber>=0.11,<0.12",
+  "reportlab",
+]
+
 [tool.hatch.envs.types]
 extra-dependencies = [
   "mypy>=1.0.0",

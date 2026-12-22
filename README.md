@@ -23,6 +23,11 @@ result = markitdown.convert("test.xlsx")
 print(result.text_content)
 ```
 
+## Convertir una carpeta de PDF en un Mac
+
+La carpeta [`pdf-a-markdown`](pdf-a-markdown/LEEME.md) convierte todos los PDF de una carpeta a
+Markdown compacto, conservando títulos y tablas.
+
 ## Contributing
 
 This project welcomes contributions and suggestions.  Most contributions require you to agree to a
